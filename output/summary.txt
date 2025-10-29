@@ -1,0 +1,28 @@
+file: C:\Users\wilson.montes\Downloads\analitica_ventas\asistencia_5000.csv
+rows: 5000
+columns: 18
+detected_date_column: fecha
+detected_att_col: 0       estado
+1       estado
+2       estado
+3       estado
+4       estado
+         ...  
+4995    estado
+4996    estado
+4997    estado
+4998    estado
+4999    estado
+Name: _raw_att_col, Length: 5000, dtype: object
+detected_hour_col: 0       hora
+1       hora
+2       hora
+3       hora
+4       hora
+        ... 
+4995    hora
+4996    hora
+4997    hora
+4998    hora
+4999    hora
+Name: _raw_hour_col, Length: 5000, dtype: object
